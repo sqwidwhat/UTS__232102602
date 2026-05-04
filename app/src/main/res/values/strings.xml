@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">UTS232102602</string>
+    <string name="gender">Jenis Kelamin</string>
+    <string-array name="gender_array">
+        <item>Laki-laki</item>
+        <item>Perempuan</item>
+    </string-array>
+    <string name="btn_info">Informasi</string>
+</resources>
